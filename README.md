@@ -1,7 +1,7 @@
 # Campus Mart Assistant — HCCDA-AI Final NAVTTC Lab 2
 
 **Name:** Murtaza Mehmood
-**Roll number:** YOUR ROLL NUMBER
+**Roll number:** 
 **Class:** Morning A
 
 An AI customer assistant for Campus Mart supermarket, built with LangChain.
